@@ -1,5 +1,17 @@
 [
   {
+    "runId": "crawl-2026-12-01T08-10-30-057Z",
+    "timestamp": "2026-12-01T08:10:30.318Z",
+    "source": "PeeringDB + OpenStreetMap Overpass + KPX/TEPCO Regional Feeds",
+    "status": "success",
+    "discoveredCandidates": 5415,
+    "verifiedNewNodes": 0,
+    "repairedLinks": 0,
+    "maritimePointsRejected": 0,
+    "durationMs": 261,
+    "details": "Continuous crawler scan finished in 261ms. Verified 0 new onshore nodes, repaired 0 links, 0 maritime errors."
+  },
+  {
     "runId": "crawl-2026-11-30T17-50-34-420Z",
     "timestamp": "2026-11-30T17:50:34.629Z",
     "source": "PeeringDB + OpenStreetMap Overpass + KPX/TEPCO Regional Feeds",
@@ -1186,17 +1198,5 @@
     "maritimePointsRejected": 0,
     "durationMs": 236,
     "details": "Continuous crawler scan finished in 236ms. Verified 0 new onshore nodes, repaired 0 links, 0 maritime errors."
-  },
-  {
-    "runId": "crawl-2026-10-26T17-57-13-166Z",
-    "timestamp": "2026-10-26T17:57:13.428Z",
-    "source": "PeeringDB + OpenStreetMap Overpass + KPX/TEPCO Regional Feeds",
-    "status": "success",
-    "discoveredCandidates": 5415,
-    "verifiedNewNodes": 0,
-    "repairedLinks": 0,
-    "maritimePointsRejected": 0,
-    "durationMs": 262,
-    "details": "Continuous crawler scan finished in 262ms. Verified 0 new onshore nodes, repaired 0 links, 0 maritime errors."
   }
 ]
